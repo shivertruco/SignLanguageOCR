@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/Users/R2/Documents/GitHub/sign-language-detector-python/test.py", line 23, in <module>
+    for img_path in os.listdir(os.path.join(DATA_DIR, dir_))[:1]:
+NotADirectoryError: [Errno 20] Not a directory: './data/.DS_Store'
